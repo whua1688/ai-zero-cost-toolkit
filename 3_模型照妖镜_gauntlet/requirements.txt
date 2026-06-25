@@ -1,0 +1,9 @@
+# LLM Gauntlet has NO third-party Python dependencies — standard library only.
+#
+# You only need:
+#   1) Python 3.9+
+#   2) A running Ollama instance (https://ollama.com) with your models pulled,
+#      reachable at http://localhost:11434
+#
+# (This file is intentionally empty of packages so `pip install -r requirements.txt`
+#  is a no-op and the benchmark stays trivially reproducible.)

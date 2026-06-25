@@ -1,0 +1,12 @@
+# 生成产物(运行即重生,不入库)
+out/
+images/
+__pycache__/
+*.pyc
+*.pyo
+*.mp4
+*.mov
+*.log
+results.json
+.DS_Store
+.venv/

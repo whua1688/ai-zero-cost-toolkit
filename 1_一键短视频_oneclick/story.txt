@@ -1,0 +1,10 @@
+# 把你的故事写在下面(可多段、中英都行)。改完保存,双击「一键生成.bat」。
+# 想换配音,改下面这行的 voice:
+#   英文磁性男声: en-US-GuyNeural   英文温暖女声: en-US-AriaNeural
+#   中文女声: zh-CN-XiaoxiaoNeural  中文男声: zh-CN-YunxiNeural
+# voice: en-US-GuyNeural
+
+A small fox found a mirror half-buried in the snow.
+At first it growled at the stranger staring back.
+But when it tilted its head, the stranger smiled too.
+That winter, the fox learned the bravest thing is to face yourself.
